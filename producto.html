@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<!--
+  STRS™ — Página de producto individual (producto.html?p=N)
+  El title, description, canonical y el schema Product se generan por producto
+  desde js/producto.js (Google ejecuta JS y los lee). Las etiquetas de abajo
+  son el valor por defecto / para scrapers de redes.
+  SEO: sustituye "TU-DOMINIO.com" por tu dominio real.
+-->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0A0A0A" />
+
+<!-- ============================ SEO (por defecto) ============================ -->
+<title>Producto — STRS™ Starstreets</title>
+<meta name="description" content="Prenda de Starstreets (STRS™), streetwear de edición limitada. Reserva tu talla online, recogida o envío local." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://TU-DOMINIO.com/producto.html" />
+
+<meta property="og:type" content="product" />
+<meta property="og:site_name" content="STRS™ — Starstreets" />
+<meta property="og:title" content="STRS™ — Starstreets" />
+<meta property="og:description" content="Ropa streetwear de edición limitada. Reserva tu talla online." />
+<meta property="og:image" content="https://TU-DOMINIO.com/img/Logo%20sin%20fondo.png" />
+<meta property="og:image:alt" content="Logo de Starstreets STRS" />
+<meta property="og:url" content="https://TU-DOMINIO.com/producto.html" />
+<meta property="og:locale" content="es_ES" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="STRS™ — Starstreets" />
+<meta name="twitter:description" content="Ropa streetwear de edición limitada. Reserva tu talla online." />
+<meta name="twitter:image" content="https://TU-DOMINIO.com/img/Logo%20sin%20fondo.png" />
+
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+<!-- Display (títulos + logo) y mono (solo códigos) desde Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Martian+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+<!-- Texto de apoyo: General Sans (grotesca geométrica) desde Fontshare -->
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+<link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <symbol id="star" viewBox="0 0 24 24">
+    <path d="M12 1.5l3.09 7.26 7.86.66-5.98 5.12 1.8 7.7L12 18.2l-6.77 4.04 1.8-7.7L1.05 9.42l7.86-.66z"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#producto">Saltar al producto</a>
+
+<!-- ======================= NAV ======================= -->
+<header class="nav" id="top">
+  <a class="nav__brand" href="index.html" aria-label="STRS inicio">
+    <span class="badge badge--sm">
+      <img class="badge__logo" src="img/Logo sin fondo.png" alt="Starstreets STRS" />
+    </span>
+    <span class="nav__wordmark">STRS<sup>™</sup></span>
+  </a>
+  <nav class="nav__links" aria-label="Principal">
+    <a href="index.html#catalogo">Catálogo</a>
+    <a class="nav__ig" href="https://www.instagram.com/starstreetsks/" target="_blank" rel="noopener">
+      Instagram <span aria-hidden="true">↗</span>
+    </a>
+  </nav>
+</header>
+
+<!-- ======================= PRODUCTO ======================= -->
+<main class="product" id="producto">
+  <a class="product__back" href="index.html#catalogo"><span aria-hidden="true">←</span> Volver al catálogo</a>
+  <!-- El carrusel + info + formulario se generan desde js/producto.js -->
+  <div class="product__grid" data-product-grid></div>
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer class="footer" aria-label="Pie">
+  <div class="footer__brand">
+    <span class="badge badge--md">
+      <img class="badge__logo" src="img/Logo sin fondo.png" alt="Starstreets STRS" />
+    </span>
+    <p class="footer__tm">STRS™ — Starstreets</p>
+  </div>
+  <nav class="footer__links" aria-label="Enlaces del pie">
+    <a href="https://www.instagram.com/starstreetsks/" target="_blank" rel="noopener">Instagram ↗</a>
+    <span class="footer__loc">Barbería · [ZONA] — recogida y envío local</span>
+  </nav>
+  <p class="footer__legal">No es una tienda online. Las reservas no son una compra; te contactamos para cerrar recogida o envío.</p>
+</footer>
+
+<script src="js/config.js"></script>
+<script src="js/products.js"></script>
+<script src="js/producto.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <circle cx="50" cy="50" r="49" fill="#FFFFFF"/>
+  <!-- estrella firma verde, asomando por detrás del lettering -->
+  <path fill="#C6F135" d="M50 20l7.7 18.2L77 39.8 62.1 52.6 66.6 71.9 50 61.4 33.4 71.9 37.9 52.6 23 39.8l19.3-1.6z"/>
+  <!-- STRS en negro macizo -->
+  <text x="50" y="59" text-anchor="middle" font-family="Arial Black, Arial, sans-serif"
+        font-weight="900" font-size="30" letter-spacing="-1" fill="#0A0A0A">STRS</text>
+</svg>

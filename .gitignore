@@ -1,0 +1,11 @@
+# Sistema operativo / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Dependencias (por si en el futuro se usa Node)
+node_modules/
+
+# Vercel
+.vercel/
