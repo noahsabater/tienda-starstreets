@@ -50,8 +50,8 @@ function setJSONLD(obj) {
 function setProductSEO(p, ref, idx) {
   const base = (typeof SITE_URL !== 'undefined' && SITE_URL) ? SITE_URL.replace(/\/$/, '') : location.origin;
   const canonical = `${base}/producto.html?p=${idx}`;
-  const title = `${p.name} — STRS™ Starstreets`;
-  const desc = `${p.name}. ${p.description || ''} Reserva tu talla online — Starstreets STRS™.`
+  const title = `${p.name} — Starstreets`;
+  const desc = `${p.name}. ${p.description || ''} Reserva tu talla online — Starstreets.`
     .replace(/\s+/g, ' ').trim().slice(0, 160);
   const img = absUrl((p.images && p.images[0]) ? p.images[0] : 'img/Logo sin fondo.png');
 
@@ -92,7 +92,7 @@ function render() {
   const { idx, p } = resolveProduct();
 
   if (!p) {
-    document.title = 'Producto no encontrado — STRS™ Starstreets';
+    document.title = 'Producto no encontrado — Starstreets';
     setMeta('name', 'robots', 'noindex, follow'); // no indexar URLs inválidas
     grid.innerHTML = `
       <div class="product__notfound">
