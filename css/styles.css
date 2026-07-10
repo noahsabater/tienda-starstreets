@@ -139,12 +139,20 @@ h1, h2, h3, p { margin: 0; }
 }
 .hero__media img, .hero__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
 .hero__overlay { position: absolute; inset: 0; z-index: 2; background: linear-gradient(180deg, rgba(10,10,10,.35) 0%, rgba(10,10,10,.2) 45%, rgba(10,10,10,.9) 100%); }
-.hero__content { position: relative; z-index: 3; max-width: 1000px; }
+.hero__content { position: relative; z-index: 3; }
 .hero__stars { display: flex; gap: .4rem; margin-bottom: 1rem; }
 .hero__stars .star { width: 1.9rem; height: 1.9rem; filter: drop-shadow(0 0 12px var(--glow)); }
-/* Tamaño ajustado para que "STARSTREETS" (palabra larga) quepa entera y no se recorte */
-.hero__title { font-family: var(--display); text-transform: uppercase; line-height: .92; letter-spacing: -.02em; font-size: clamp(2.5rem, 12vw, 8rem); }
+/* Título del hero: "DROP 01" en una línea. La marca va en una línea en desktop
+   (STARSTREETS llena el ancho) y apilada STAR/STREETS en móvil, más grande. */
+.hero__title { font-family: var(--display); text-transform: uppercase; line-height: .9; letter-spacing: -.02em; }
 .hero__title .line { display: block; overflow: hidden; }
+.hero__line--drop, .hero__line--brand { font-size: clamp(2.5rem, 11vw, 14rem); }
+.brand-b { display: inline; }
+@media (max-width: 619px) {
+  .hero__line--drop  { font-size: 12vw; }
+  .hero__line--brand { font-size: 17vw; line-height: .85; }
+  .brand-b { display: block; }
+}
 .hero__accent { color: var(--lime); }
 .hero__sub { font-family: var(--sans); font-weight: 500; color: var(--grey); font-size: clamp(.9rem, 2.4vw, 1.05rem); margin: 1.2rem 0 1.9rem; max-width: 40ch; }
 .hero__cta { font-size: 1rem; }
@@ -328,9 +336,9 @@ h1, h2, h3, p { margin: 0; }
 /* ===================== REVEAL / ENTRADAS DE HERO ===================== */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
 .reveal.is-in { opacity: 1; transform: none; }
-.hero__title .line span { display: inline-block; transform: translateY(110%); animation: rise .9s var(--ease) forwards; }
-.hero__title .line:nth-child(1) span { animation-delay: .1s; }
-.hero__title .line:nth-child(2) span { animation-delay: .22s; }
+.hero__title .anim { display: inline-block; transform: translateY(110%); animation: rise .9s var(--ease) forwards; }
+.hero__line--drop .anim { animation-delay: .1s; }
+.hero__line--brand .anim { animation-delay: .22s; }
 @keyframes rise { to { transform: translateY(0); } }
 
 /* ===================== PREFERS-REDUCED-MOTION ======================== */
@@ -338,7 +346,7 @@ h1, h2, h3, p { margin: 0; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
   .reveal { opacity: 1; transform: none; }
-  .hero__title .line span { transform: none; }
+  .hero__title .anim { transform: none; }
   .tagstrip__track { animation: none !important; transform: none !important; }
   .carousel__track { transition: none !important; }
 }

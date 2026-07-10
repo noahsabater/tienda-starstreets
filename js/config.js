@@ -26,4 +26,4 @@ const HERO_CONFIG = {
    Déjalo vacío y las páginas de producto usarán el dominio actual
    automáticamente. (Para los archivos estáticos —index.html, producto.html,
    sitemap.xml, robots.txt— busca y reemplaza el texto "TU-DOMINIO.com".) */
-const SITE_URL = ''; // <- ej: 'https://starstreets.com'
+const SITE_URL = 'https://tienda-starstreets.vercel.app'; // dominio de Vercel (cámbialo si pones dominio propio)
